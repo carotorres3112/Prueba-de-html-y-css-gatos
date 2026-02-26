@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+
+  <head>
+    <title>AppDeGatos</title>
+    <link href="style.css" rel="stylesheet">
+  </head>
+
+  <body>
+    <h2>AppDeGatos</h2>
+    <main>
+      <h3>Imágenes de gatos</h3>
+      <!-- TODO: Agregar enlace a imagenes de gatos-->
+      <p>Haz click aqui para ver mas <a href="#" target="_blank">imágenes de gatos</a></p>
+
+      <a href="#" target="-blank"><img src="https://png.pngtree.com/thumb_back/fh260/background/20230609/pngtree-an-orange-tabby-cat-laying-next-to-a-white-background-image_2965267.jpg" class="imagen-de-gatos" alt="Un lindo gato naranja recostado sobre su espalda"></a>
+
+      <hr>
+      <h3>Listas de gatos</h3>
+      <!--listas-->
+      <div> 
+        <p> Cosas que los gatos <em>aman</em>:</p>
+        <ul>
+          <li>Menta gatuna</li>
+          <li>Apuntadores</li>
+          <li><s>Lasaña</s> </li>
+        </ul>
+        <img src="imagenes/lazana.jpg.png" alt="lazaña">
+
+        <p> Cosas que los gatos <strong>odian</strong>:</p>
+        <ol>
+          <li>Tratamientos antipulgas </li>
+          <li>Truenos </li> 
+          <li>Otros gatos </li>
+        </ol>
+      </div>
+      <img src="imagenes/gatos.webp" class="imagen-de-gatos" alt="varios gatos">
+
+      <form action="/enviar-respuesta">
+        <!--botones de radio-->
+        <label for="interior">
+          <input id="interior" type="radio" value="interior" name="interior-exterior" checked> Interior
+        </label><br>
+
+        <label for="exterior">
+          <input id="exterior" type="radio" value="exterior" name="interior-exterior"> Exterior
+        </label><br>
+
+        <!--casillas de verificacion-->
+        <label for="carinoso">
+          <input id="carinoso" type="checkbox" value="carinoso" name="personalidad" checked> Cariñoso
+        </label><br>
+
+        <label for="perezoso">
+          <input id="perezoso" type="checkbox" value="perezoso" name="personalidad"> Perezoso
+        </label><br>
+
+        <label for="energetico">
+          <input id="energetico" type="checkbox" value="energetico" name="personalidad"> Energico
+        </label><br>
+        <!-- texto y boton enviar-->
+        <input type="text" placeholder="URL de la foto de tu gato" required><br>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </main>
+
+    <footer>
+      <p><small> Sin Derechos de autor -<a href="https://www.freecodecamp.org/espanol/" target="_blank">freeCodeCamp.org </a></small></p>
+    </footer>
+  </body>
+</html>
